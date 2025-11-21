@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Sius FX | Professional Forex Trading</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css"> 
+    
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+
+    <style>
+        /* Menggabungkan CSS di sini agar kode lengkap dalam satu file */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth; 
+        }
+
+        /* PERBAIKAN Z-INDEX: Memastikan Navbar selalu di atas */
+        .navbar {
+            z-index: 1030; 
+        }
+
+        /* Container utama Carousel, mengatur tinggi */
+        .hero-carousel {
+            height: 90vh; 
+            overflow: hidden; 
+        }
+
+        /* Styling untuk gambar di dalam Carousel */
+        .hero-img {
+            height: 90vh; 
+            object-fit: cover; 
+            filter: brightness(60%); 
+        }
+
+        /* Styling untuk caption (teks) Carousel */
+        .carousel-caption {
+            top: 50%; 
+            transform: translateY(-50%); 
+            bottom: auto; 
+            background-color: rgba(0, 0, 0, 0.4); 
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px); 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+
+
+        .navbar-brand {
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            font-weight: 500;
+        }
+
+
+        .bg-black {
+            background-color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold text-success" href="#home">
+                <i class="fas fa-chart-line mr-2"></i> SIUS FX
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto"> 
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#data-analysis">Analisis</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Tentang</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-success text-white ml-md-3 px-4" href="#contact">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="home" class="carousel slide hero-carousel" data-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/trade_new_1.jpg" class="d-block w-100 hero-img" alt="Grafik Trading Forex 1">
+                <div class="carousel-caption d-none d-md-block carousel-overlay">
+                    <h1 class="display-4 font-weight-bold">Kuasai Pasar Forex</h1>
+                    <p class="lead">Partner terpercaya untuk Analisis, Edukasi, dan Profit Konsisten.</p>
+                    <a href="#services" class="btn btn-success btn-lg shadow mt-3">Mulai Trading</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/trade_new_2.jpg" class="d-block w-100 hero-img" alt="Setup Trading Desktop">
+                <div class="carousel-caption d-none d-md-block carousel-overlay">
+                    <h1 class="display-4 font-weight-bold">Edukasi Intensif</h1>
+                    <p class="lead">Belajar strategi trading dari mentor berpengalaman hingga Anda profit mandiri.</p>
+                    <a href="#services" class="btn btn-success btn-lg shadow mt-3">Lihat Kurikulum</a>
+                </div>
+            </div>
+            
+            <div class="carousel-item">
+                <img src="img/trade_new_3.jpg" class="d-block w-100 hero-img" alt="Layar Profit Trading">
+                <div class="carousel-caption d-none d-md-block carousel-overlay">
+                    <h1 class="display-4 font-weight-bold">Manajemen Risiko Terbaik</h1>
+                    <p class="lead">Lindungi modal Anda dengan strategi risiko yang teruji dan disiplin.</p>
+                    <a href="#services" class="btn btn-success btn-lg shadow mt-3">Hubungi Konsultan</a>
+                </div>
+            </div>
+        </div> 
+
+        <button class="carousel-control-prev" type="button" data-target="#home" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-target="#home" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </button>
+    </div>
+    
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold">Layanan Kami</h2>
+                <p class="text-muted">Solusi lengkap untuk kebutuhan trading Anda</p>
+                <hr class="w-25 border-success">
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm service-card text-center p-4">
+                        <div class="mb-3">
+                            <i class="fas fa-chart-bar fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="font-weight-bold">Analisa Teknikal</h5>
+                        <p class="text-muted">Sinyal harian akurat berbasis price action dan indikator premium.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm service-card text-center p-4">
+                        <div class="mb-3">
+                            <i class="fas fa-graduation-cap fa-3x text-success"></i>
+                        </div>
+                        <h5 class="font-weight-bold">Edukasi Trading</h5>
+                        <p class="text-muted">Mentoring dari zero to pro dengan kurikulum terstruktur.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm service-card text-center p-4">
+                        <div class="mb-3">
+                            <i class="fas fa-shield-alt fa-3x text-danger"></i>
+                        </div>
+                        <h5 class="font-weight-bold">Manajemen Risiko</h5>
+                        <p class="text-muted">Strategi proteksi modal agar akun Anda tetap aman dari Margin Call.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="data-analysis" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-weight-bold">Data Kinerja Trading Kami</h2>
+                <p class="text-muted">Metrik performa berdasarkan pasangan mata uang utama.</p>
+                <hr class="w-25 border-success">
+            </div>
+            
+            <div id="myPlot" style="width:100%; max-width:900px; margin:0 auto;"></div>
+
+        </div>
+    </section>
+    
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="font-weight-bold mb-3">Mengapa SIUS FX?</h2>
+                    <p class="text-muted">Kami bukan sekadar penyedia sinyal. Kami adalah komunitas trader yang fokus pada pertumbuhan jangka panjang.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> Transparansi Data 100%</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> Mentor Berpengalaman 5+ Tahun</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i> Support 24/7</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card shadow p-4 border-0">
+                        <label>Akurasi Sinyal</label>
+                        <div class="progress mb-3" style="height: 10px;">
+                            <div class="progress-bar bg-success" style="width: 88%"></div>
+                        </div>
+                        <label>Kepuasan Klien</label>
+                        <div class="progress mb-3" style="height: 10px;">
+                            <div class="progress-bar bg-primary" style="width: 95%"></div>
+                        </div>
+                        <label>Retensi Member</label>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-warning" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h2 class="font-weight-bold mb-4">Siap Profit Hari Ini?</h2>
+                    <p class="mb-5">Hubungi kami untuk konsultasi gratis portofolio Anda.</p>
+                    <form>
+                        <div class="form-row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Nama Lengkap">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Alamat Email">
+                            </div>
+                        </div>
+                        <textarea class="form-control mb-3" rows="4" placeholder="Pesan Anda"></textarea>
+                        <button class="btn btn-success btn-block btn-lg font-weight-bold">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-3 bg-black text-center text-white" style="background-color: #000;">
+        <small>&copy; 2025 Sius FX. All Rights Reserved.</small>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <script>
+        /* === Fungsionalitas Plotly Chart (Vertikal) === */
+        const xArray = ["EUR/USD", "GBP/JPY", "USD/CAD", "AUD/USD", "NZD/USD"];
+        const yArray = [550, 490, 440, 240, 150]; 
+
+        const data = [{
+            x: xArray,
+            y: yArray,
+            type: "bar",
+            orientation: "v", 
+            marker: {
+                color: "rgba(0,0,255,0.7)", 
+                line: {
+                    width: 1.5,
+                    color: "rgba(0,0,0,0.5)"
+                }
+            }
+        }];
+
+        const layout = {
+            title: {
+                text: "Kinerja Trading Berdasarkan Pair (Total Pips)",
+                font: {
+                    family: 'Arial, sans-serif',
+                    size: 24,
+                    color: '#333'
+                }
+            },
+            xaxis: {
+                title: "Pasangan Mata Uang (Pair)",
+                automargin: true
+            },
+            yaxis: {
+                title: "Total Pips yang Diperoleh",
+                automargin: true
+            },
+            margin: {
+                l: 50,
+                r: 50,
+                b: 100,
+                t: 70
+            },
+            plot_bgcolor: "rgba(240, 240, 240, 0.5)"
+        };
+
+        Plotly.newPlot("myPlot", data, layout);
+
+
+        /* === Fungsionalitas ScrollSpy dan Smooth Scroll === */
+        $(document).ready(function() {
+            // 1. Smooth Scroll untuk Navigasi Internal (Dipercepat menjadi 300ms)
+            $('a[href^="#"]').on('click', function(event) {
+                if (this.hash !== "") {
+                    event.preventDefault();
+                    var hash = this.hash;
+
+                    // Fungsi animate() memerlukan JQuery Full
+                    $('html, body').animate({
+                        scrollTop: $(hash).offset().top - 70 
+                    }, 0, function() { // <-- Durasi diubah dari 800 menjadi 300
+                        window.location.hash = hash;
+                    });
+                }
+            });
+
+            // 2. ScrollSpy Kustom untuk Menangani Kelas 'active' pada Navbar
+            function updateActiveNav() {
+                var scrollPos = $(document).scrollTop();
+                var navbarHeight = $('.navbar').outerHeight(); 
+
+                $('section, .hero-carousel').each(function() {
+                    var currLink = $(this);
+                    var sectionId = currLink.attr('id');
+
+                    if (sectionId) {
+                        var refElement = $('#' + sectionId);
+
+                        if (refElement.offset()) {
+                            var topPos = refElement.offset().top - navbarHeight;
+                            var bottomPos = topPos + refElement.outerHeight();
+
+                            if (scrollPos >= topPos && scrollPos < bottomPos) {
+                                $('.navbar-nav > li.nav-item').removeClass('active');
+                                $('.navbar-nav').find('a[href="#' + sectionId + '"]').closest('li.nav-item').addClass('active');
+                            }
+                        }
+                    }
+                });
+
+                // Pastikan Home aktif saat di paling atas
+                if ($('#services').length && scrollPos < ($('#services').offset().top - navbarHeight)) {
+                    $('.navbar-nav > li.nav-item').removeClass('active');
+                    $('.navbar-nav').find('a[href="#home"]').closest('li.nav-item').addClass('active');
+                }
+            }
+
+            $(window).on('scroll', updateActiveNav);
+            updateActiveNav();
+        });
+    </script>
+    </body>
+</html>
